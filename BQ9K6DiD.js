@@ -1,0 +1,1 @@
+import{tn as e}from"./7TFi6utR.js";var t=`/assets/Dd7dj-GP.ttf`,n=null;function r(){return n||(n=i(),n)}async function i(){if(!(typeof document>`u`||typeof FontFace!=`function`||!document.fonts)){await e();try{let e=new FontFace(`Mana`,`url(${t}) format('truetype')`,{weight:`normal`,style:`normal`,display:`swap`});document.fonts.add(await e.load())}catch{}}}export{r as t};

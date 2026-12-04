@@ -1,0 +1,1 @@
+import{r as e}from"./B-YfwAAW2.js";import{y as t}from"./7TFi6utR.js";import{c as n}from"./DDy10XEL.js";function r(e,r,i){return e===null||!r?e:n(t(r))}function i(t,n){let i=e().perf;return r(t,n,i)}export{i as n,r as t};

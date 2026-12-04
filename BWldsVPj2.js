@@ -1,0 +1,1 @@
+function e(e,t){let n=Math.abs(e),r=10**t;if(t===0)return n%10;let i=n%r,a=Math.min(1,Math.max(0,i-(r-1)));return Math.floor(n/r)%10+a}function t(e){return Math.max(1,Math.floor(Math.log10(Math.max(1,Math.abs(Math.round(e)))))+1)}export{e as n,t};

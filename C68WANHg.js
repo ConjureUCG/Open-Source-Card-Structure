@@ -1,0 +1,1 @@
+import{t as e}from"./SIfiwpqq.js";import{t}from"./DOEwr96h.js";var n=e(),r=e=>t.subscribe(e),i=()=>t.getSnapshot();function a(){return(0,n.useSyncExternalStore)(r,i,i)}function o(e){return e.incoming.length+e.invites.length+e.partyInvites.length}export{a as n,o as t};

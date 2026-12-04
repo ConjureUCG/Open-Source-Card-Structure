@@ -1,0 +1,1 @@
+var e=`/api/mtg`;export{e as t};

@@ -1,0 +1,1 @@
+var e=[`plain`,`geode`,`step-cut`,`step-cut-ii`,`brilliant`,`octagon-brilliant`,`dragonscale`,`sunburst`,`deep-octagon`,`scalemail`,`deep-resin`,`aurora`,`arcana`,`mana-halo`,`spun-metal`,`kintsugi`,`shot-silk`,`opal`,`guilloche`,`ghost-foil`,`molten-gold`,`secret-lair`,`breaker`,`gold-kintsugi`],t=new Set(e);function n(e){return typeof e==`string`&&t.has(e)}export{n,e as t};

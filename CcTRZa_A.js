@@ -1,0 +1,1 @@
+import{D as e}from"./7TFi6utR.js";import"./DDy10XEL.js";function t(e,t){return e===null||t===`flat`&&e!==`printed`}function n(n){return t(n,e().render)}export{t as n,n as t};
